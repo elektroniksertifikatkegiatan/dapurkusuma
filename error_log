@@ -1,0 +1,21 @@
+[28-Jan-2026 02:32:00 UTC] PHP Warning:  include(../config/database.php): Failed to open stream: No such file or directory in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 3
+[28-Jan-2026 02:32:00 UTC] PHP Warning:  include(): Failed opening '../config/database.php' for inclusion (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 3
+[28-Jan-2026 02:32:00 UTC] PHP Warning:  Undefined variable $conn in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 8
+[28-Jan-2026 02:32:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/aioaomjk/dapurkusuma.elinktech.id/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 8
+[28-Jan-2026 02:32:02 UTC] PHP Warning:  include(../config/database.php): Failed to open stream: No such file or directory in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 3
+[28-Jan-2026 02:32:02 UTC] PHP Warning:  include(): Failed opening '../config/database.php' for inclusion (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 3
+[28-Jan-2026 02:32:02 UTC] PHP Warning:  Undefined variable $conn in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 8
+[28-Jan-2026 02:32:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/aioaomjk/dapurkusuma.elinktech.id/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/aioaomjk/dapurkusuma.elinktech.id/index.php on line 8
+[07-Feb-2026 16:07:55 Asia/Makassar] PHP Warning:  Undefined array key "phone" in /home/aioaomjk/dapurkusuma.elinktech.id/process_message.php on line 7
+[19-Feb-2026 13:16:58 Asia/Makassar] PHP Warning:  Undefined array key "qty" in /home/aioaomjk/dapurkusuma.my.id/order_process.php on line 11
+[19-Feb-2026 13:16:58 Asia/Makassar] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aioaomjk/dapurkusuma.my.id/order_process.php on line 22
+[19-Feb-2026 13:17:30 Asia/Makassar] PHP Warning:  Undefined array key "qty" in /home/aioaomjk/dapurkusuma.my.id/order_process.php on line 11
+[19-Feb-2026 13:17:30 Asia/Makassar] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aioaomjk/dapurkusuma.my.id/order_process.php on line 22
+[19-Feb-2026 13:18:18 Asia/Makassar] PHP Warning:  Undefined array key "qty" in /home/aioaomjk/dapurkusuma.my.id/order_process.php on line 11
+[19-Feb-2026 13:18:18 Asia/Makassar] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aioaomjk/dapurkusuma.my.id/order_process.php on line 22

@@ -1,0 +1,21 @@
+{
+  "name": "dapur-kusuma-app",
+  "version": "1.0.0",
+  "description": "Sistem Informasi Penjualan Sambal Dapur Kusuma (Landing Page & Admin Dashboard)",
+  "main": "index.php",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./public/assets/css/style.css --watch"
+  },
+  "keywords": [
+    "php",
+    "tailwindcss",
+    "ecommerce",
+    "mysql"
+  ],
+  "author": "Web Developer Profesional",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
